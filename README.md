@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="docs/screenshots/readme/simulator-demo.mp4">Watch the 12-second demo</a> ·
+  <a href="#a-linked-eq-edit">Watch the 12-second demo</a> ·
   <a href="#simulator-features">Features</a> ·
   <a href="#hardware-testing">Hardware testing</a> ·
   <a href="#roadmap">Roadmap</a>
@@ -32,7 +32,11 @@ I built OpenAmpControl for an amplifier I still take to shows. I wanted to prepa
 
 ### A linked EQ edit
 
-In the [silent walkthrough](docs/screenshots/readme/simulator-demo.mp4), a change at 125 Hz takes the left subwoofer’s EQ band from +3 to +5 dB. The review shows the same change on the linked right channel. After applying it in the simulator, the view switches to the routing matrix.
+At 125 Hz, a change from +3 to +5 dB affects both linked subwoofers. The simulator shows the old and new values side by side before applying the edit. The clip ends with a look at the routing matrix.
+
+https://github.com/user-attachments/assets/ba14a5fc-5764-4db5-895f-42815e22300d
+
+[Download the walkthrough](https://raw.githubusercontent.com/arasch-saffari/openampcontrol/main/docs/screenshots/readme/simulator-demo.mp4) · MP4 · 12 seconds · no audio
 
 | Review both outputs | Check the six output mixes |
 | --- | --- |
