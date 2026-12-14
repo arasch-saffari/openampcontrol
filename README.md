@@ -6,13 +6,14 @@
 </p>
 
 <p align="center">
-  <a href="#a-linked-eq-edit">Watch the 12-second demo</a> ·
+  <a href="#simulator-walkthrough">Video walkthrough</a> ·
+  <a href="#screenshot-gallery">Screenshot gallery</a> ·
   <a href="#simulator-features">Features</a> ·
   <a href="#hardware-testing">Hardware testing</a> ·
   <a href="#roadmap">Roadmap</a>
 </p>
 
-![OpenAmpControl simulator showing two inputs, four amplifier outputs and two auxiliary outputs](docs/screenshots/readme/simulator.png)
+[![OpenAmpControl simulator showing two inputs, four amplifier outputs and two auxiliary outputs](docs/screenshots/readme/overview.png)](docs/screenshots/readme/overview.png)
 
 *The simulator uses sample channel names and synthetic meters. The blue outline marks a linked pair of subwoofer outputs.*
 
@@ -30,17 +31,27 @@ I built OpenAmpControl for an amplifier I still take to shows. I wanted to prepa
 | Edit linked channels | Check the old and new values for both channels before applying a change. |
 | Prepare a show | Name channels, save a local profile, reopen it and review settings from supported AllControl preset files. |
 
-### A linked EQ edit
+## Simulator walkthrough
 
-At 125 Hz, a change from +3 to +5 dB affects both linked subwoofers. The simulator shows the old and new values side by side before applying the edit. The clip ends with a look at the routing matrix.
+Follow a linked EQ change from draft to confirmation, compare the output crossovers, and preview a new input mix in the routing matrix. The walkthrough also opens the local profile and the acoustic delay calculator.
 
-https://github.com/user-attachments/assets/ba14a5fc-5764-4db5-895f-42815e22300d
+[**Open the video**](https://raw.githubusercontent.com/arasch-saffari/openampcontrol/main/docs/screenshots/readme/simulator-walkthrough.mp4) · MP4 · 38 seconds · silent screen recording
 
-[Download the walkthrough](https://raw.githubusercontent.com/arasch-saffari/openampcontrol/main/docs/screenshots/readme/simulator-demo.mp4) · MP4 · 12 seconds · no audio
+## Screenshot gallery
 
-| Review both outputs | Check the six output mixes |
+Select any screenshot to view it at full size.
+
+| Channel DSP | Linked EQ review |
 | --- | --- |
-| [![EQ review showing both subwoofer channels before and after the edit](docs/screenshots/readme/peq-review.png)](docs/screenshots/readme/peq-review.png) | [![Routing matrix with two input sends per output](docs/screenshots/readme/routing.png)](docs/screenshots/readme/routing.png) |
+| [![Output channel DSP with EQ curve and band controls](docs/screenshots/readme/channel-dsp.png)](docs/screenshots/readme/channel-dsp.png) | [![Confirmation dialog comparing the old and new EQ values for both linked outputs](docs/screenshots/readme/peq-review.png)](docs/screenshots/readme/peq-review.png) |
+
+| Crossover overview | Routing matrix |
+| --- | --- |
+| [![Crossover settings for all six outputs](docs/screenshots/readme/crossovers.png)](docs/screenshots/readme/crossovers.png) | [![Routing matrix showing the two input sends per output](docs/screenshots/readme/routing-matrix.png)](docs/screenshots/readme/routing-matrix.png) |
+
+| Local profile | Acoustic calculator |
+| --- | --- |
+| [![Local profile controls and channel names](docs/screenshots/readme/local-profile.png)](docs/screenshots/readme/local-profile.png) | [![Acoustic delay calculator showing distance and time](docs/screenshots/readme/calculator.png)](docs/screenshots/readme/calculator.png) |
 
 ## Hardware testing
 
